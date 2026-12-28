@@ -1,5 +1,5 @@
 replicas: 1
 image:
-  repository: ghcr.io/modhafferraihane/gitops-demo
+  repository: nginx
   tag: "alpine"
 nodePort: 30080
